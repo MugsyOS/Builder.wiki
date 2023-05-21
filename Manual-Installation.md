@@ -223,7 +223,7 @@ This **very rough** in progress document outlines the basic process of setting u
     cd /var/mugsyOS/backend/dev/decaf/
     uvicorn main:app --reload --host mugsySolo.local
 
-    cd /var/mugsyOS/frontend/dev/juneFront/
+    cd /var/mugsyOS/frontend/dev/mugsyFront/
     npm start
     ```
 
