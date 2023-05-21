@@ -4,7 +4,7 @@ This **very rough** in progress document outlines the basic process of setting u
 
 ### **Please note the following:**
 * This is an incomplete walk though and a lot of these commands are not meant for a production system. 
-* This is meant only to be a rough starting point for documentation while I finalize things like application installation locations, build scripts and remove any non-standard or hacky bits from the process. **You should consider this doc only as a rough outline that illustrates some of the primary systems required to run mugsyOS, and not as a completed guide ready to be followed**
+* This is meant only to be a rough starting point for documentation while I finalize things like application installation locations, build scripts and remove any non-standard or hacky bits from the process. **You should consider this doc only as a rough outline that illustrates some of the primary systems required to run mugsyOS, and not as a completed guide ready to be followed.**
 * This set up does not include any process management steps, so there is no automatic or service based application startup, etc.
 * mugsyOS will not live in /var. 
 * Several steps are not included yet!
